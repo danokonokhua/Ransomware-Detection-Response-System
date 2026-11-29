@@ -1,0 +1,52 @@
+2026-11-29 14:41:39.450 | INFO     | __main__:<module>:9 - Testing Phase 1...
+2026-11-29 14:42:29.042 | INFO     | app.detectors.file_monitor:start:153 - FileMonitor started watching: C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\test_monitor
+2026-11-29 14:42:31.560 | INFO     | app.detectors.file_monitor:stop:165 - FileMonitor stopped.
+2026-11-29 14:43:58.301 | INFO     | app.detectors.file_monitor:start:159 - FileMonitor started watching: C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\test_monitor_p2
+2026-11-29 14:44:04.334 | INFO     | app.detectors.file_monitor:stop:171 - FileMonitor stopped.
+2026-11-29 14:47:38.311 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129134738-6CEBED recorded with score 95. Evidence preserved.
+2026-11-29 15:07:43.575 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129140743-B403E9 recorded with score 95. Evidence preserved.
+2026-11-29 15:09:47.728 | INFO     | app.detectors.file_monitor:start:160 - FileMonitor started watching: C:\Users\okdan\AppData\Local\Temp\pytest-of-okdan\pytest-1\test_file_monitor_lifecycle0\watch
+2026-11-29 15:09:48.732 | INFO     | app.detectors.file_monitor:stop:172 - FileMonitor stopped.
+2026-11-29 15:10:59.904 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129141059-C0663D recorded with score 95. Evidence preserved.
+2026-11-29 15:11:01.387 | INFO     | app.detectors.process_monitor:start:114 - ProcessMonitor background thread started.
+2026-11-29 15:11:02.902 | INFO     | app.detectors.process_monitor:stop:122 - ProcessMonitor background thread stopped.
+2026-11-29 15:13:03.531 | INFO     | app.detectors.file_monitor:start:160 - FileMonitor started watching: C:\Users\okdan\AppData\Local\Temp\pytest-of-okdan\pytest-2\test_file_monitor_lifecycle0\watch
+2026-11-29 15:13:04.541 | INFO     | app.detectors.file_monitor:stop:172 - FileMonitor stopped.
+2026-11-29 15:14:13.304 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129141413-3B555A recorded with score 95. Evidence preserved.
+2026-11-29 15:14:16.044 | INFO     | app.detectors.process_monitor:start:114 - ProcessMonitor background thread started.
+2026-11-29 15:14:17.538 | INFO     | app.detectors.process_monitor:stop:122 - ProcessMonitor background thread stopped.
+2026-11-29 15:20:19.864 | INFO     | app.core.system:start:106 - Starting RDRS System services...
+2026-11-29 15:20:19.872 | INFO     | app.detectors.file_monitor:start:160 - FileMonitor started watching: C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox
+2026-11-29 15:20:19.890 | INFO     | app.detectors.process_monitor:start:114 - ProcessMonitor background thread started.
+2026-11-29 15:20:23.315 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-AE8942 recorded with score 80. Evidence preserved.
+2026-11-29 15:20:23.576 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-8C1147 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:23.642 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-1D469D recorded with score 95. Evidence preserved.
+2026-11-29 15:20:23.721 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-AA9142 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:23.790 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-B5FE19 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:23.870 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-37AFAE recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.003 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142023-70C416 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.081 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-C295A8 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.163 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-889522 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.267 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-9415F4 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.342 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-B84347 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.440 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-2F88F2 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.518 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-144CB1 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.606 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-0F344F recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.677 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-24351A recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.788 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-BDB55B recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.884 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-E3D603 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:24.988 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142024-192194 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:25.070 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142025-8F16FD recorded with score 95. Evidence preserved.
+2026-11-29 15:20:25.182 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142025-7A9395 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:25.301 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142025-B61698 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:25.396 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142025-AE3471 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:25.432 | INFO     | app.core.system:stop:112 - Stopping RDRS System services...
+2026-11-29 15:20:25.488 | WARNING  | app.detectors.response:respond:127 - Incident INC-20261129142025-55F976 recorded with score 95. Evidence preserved.
+2026-11-29 15:20:26.125 | INFO     | app.detectors.file_monitor:stop:172 - FileMonitor stopped.
+2026-11-29 15:20:28.017 | INFO     | app.detectors.process_monitor:stop:122 - ProcessMonitor background thread stopped.
+2026-11-29 15:30:45.844 | INFO     | __main__:main:32 - Starting RDRS v1.0.0 [Simulation Mode: True]
+2026-11-29 15:30:45.852 | INFO     | __main__:main:35 - Watched Directories: ['data/sandbox']
+2026-11-29 15:30:45.853 | INFO     | __main__:main:39 - Launching REST API and SOC Dashboard at http://127.0.0.1:8000
+2026-11-29 15:30:46.649 | INFO     | app.core.system:start:106 - Starting RDRS System services...
+2026-11-29 15:30:46.652 | INFO     | app.detectors.file_monitor:start:160 - FileMonitor started watching: C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox
+2026-11-29 15:30:46.677 | INFO     | app.detectors.process_monitor:start:114 - ProcessMonitor background thread started.

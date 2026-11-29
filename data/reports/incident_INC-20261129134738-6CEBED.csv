@@ -1,0 +1,59 @@
+=== INCIDENT SUMMARY ===
+Incident UUID,INC-20261129134738-6CEBED
+Timestamp,2026-11-29T13:47:38.298797
+Threat Score,95
+Threat Level,Critical
+Suspect PID,35472
+Suspect Name,python.exe
+Summary,"Rapid encryption burst (21 mods/min, avg entropy 7.7667); Mass rename/extension change burst (20 renames, 20 ext changes); High entropy content detected (avg: 7.7667, count >= 7.0: 20)"
+
+=== TIMELINE & AFFECTED FILES ===
+Timestamp,Event Type,File Path,Entropy
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_5.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_10.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_1.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_8.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_15.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_12.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_17.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_6.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_14.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_13.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_6.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_4.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_19.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_9.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_14.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_13.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_11.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_7.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_1.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_18.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_9.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_2.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_0.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_18.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_19.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_11.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_3.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_16.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_3.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_7.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_17.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_10.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_12.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_4.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_15.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_5.locked,
+2026-11-29T13:47:38.298797,MODIFIED,data\sandbox\notes.txt,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_16.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_2.locked,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_8.docx,
+2026-11-29T13:47:38.298797,MODIFIED,C:\Users\okdan\Desktop\Cyber Security Road Map\Internmo_files\Project files\Ransomware Detection & Response System\rdrs\data\sandbox_test_p5\doc_0.docx,
+
+=== REMEDIATION RECOMMENDATIONS ===
+Isolate infected network endpoints immediately to prevent lateral traversal.
+Preserve forensic evidence in the quarantine directory for malware analysis.
+Verify integrity of local shadow copies and offline backup repositories.
+Revoke compromised credential sessions and cycle service account tokens.
+Deploy perimeter firewall rules blocking suspect outbound C2 communication.

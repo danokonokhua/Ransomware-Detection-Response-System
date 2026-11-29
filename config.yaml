@@ -1,0 +1,45 @@
+# Ransomware Detection & Response System (RDRS) Configuration
+system:
+  name: "RDRS"
+  version: "1.0.0"
+  simulation_mode: true
+  environment: "development"
+
+monitoring:
+  watched_directories:
+    - "data/sandbox"
+  quarantine_directory: "data/quarantine"
+  database_url: "sqlite:///data/rdrs.db"
+  entropy_sample_size_bytes: 65536  # 64 KB
+  sliding_window_seconds: 60
+  process_poll_interval_seconds: 2.0
+
+thresholds:
+  entropy_threshold: 7.0
+  rapid_modifications_threshold: 15
+  mass_renames_threshold: 10
+  extension_changes_threshold: 10
+  cpu_spike_threshold: 70.0
+
+threat_weights:
+  rapid_encryption: 40
+  mass_rename: 30
+  high_entropy: 25
+  cpu_spike: 15
+  unknown_program: 10
+
+threat_bands:
+  normal_max: 39
+  warning_min: 40
+  warning_max: 69
+  critical_min: 70
+
+logging:
+  directory: "logs"
+  rotation: "10 MB"
+  retention: "14 days"
+  level: "INFO"
+
+api:
+  host: "127.0.0.1"
+  port: 8000

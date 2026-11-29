@@ -1,0 +1,54 @@
+2026-11-29 14:47:38.297 | INFO     | [AUDIT] Evidence preservation: 20 files safely copied to data\quarantine\INC-20261129134738-6CEBED (Original files untouched)
+2026-11-29 14:47:38.298 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=35472 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:07:43.575 | INFO     | [AUDIT] Evidence preservation: 42 files safely copied to C:\Users\okdan\AppData\Local\Temp\pytest-of-okdan\pytest-0\test_section_15_simulated_atta0\quarantine\INC-20261129140743-B403E9 (Original files untouched)
+2026-11-29 15:07:43.575 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=6848 (MBAMService.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:10:59.899 | INFO     | [AUDIT] Evidence preservation: 44 files safely copied to C:\Users\okdan\AppData\Local\Temp\pytest-of-okdan\pytest-1\test_section_15_simulated_atta0\quarantine\INC-20261129141059-C0663D (Original files untouched)
+2026-11-29 15:10:59.900 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=6848 (MBAMService.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:14:13.296 | INFO     | [AUDIT] Evidence preservation: 46 files safely copied to C:\Users\okdan\AppData\Local\Temp\pytest-of-okdan\pytest-2\test_section_15_simulated_atta0\quarantine\INC-20261129141413-3B555A (Original files untouched)
+2026-11-29 15:14:13.296 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=6848 (MBAMService.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:23.303 | INFO     | [AUDIT] Evidence preservation: 5 files safely copied to data\quarantine\INC-20261129142023-AE8942 (Original files untouched)
+2026-11-29 15:20:23.308 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:23.572 | INFO     | [AUDIT] Evidence preservation: 10 files safely copied to data\quarantine\INC-20261129142023-8C1147 (Original files untouched)
+2026-11-29 15:20:23.574 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:23.636 | INFO     | [AUDIT] Evidence preservation: 10 files safely copied to data\quarantine\INC-20261129142023-1D469D (Original files untouched)
+2026-11-29 15:20:23.639 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:23.716 | INFO     | [AUDIT] Evidence preservation: 11 files safely copied to data\quarantine\INC-20261129142023-AA9142 (Original files untouched)
+2026-11-29 15:20:23.719 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:23.780 | INFO     | [AUDIT] Evidence preservation: 11 files safely copied to data\quarantine\INC-20261129142023-B5FE19 (Original files untouched)
+2026-11-29 15:20:23.788 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:23.866 | INFO     | [AUDIT] Evidence preservation: 12 files safely copied to data\quarantine\INC-20261129142023-37AFAE (Original files untouched)
+2026-11-29 15:20:23.868 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.000 | INFO     | [AUDIT] Evidence preservation: 12 files safely copied to data\quarantine\INC-20261129142023-70C416 (Original files untouched)
+2026-11-29 15:20:24.001 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.075 | INFO     | [AUDIT] Evidence preservation: 13 files safely copied to data\quarantine\INC-20261129142024-C295A8 (Original files untouched)
+2026-11-29 15:20:24.077 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.156 | INFO     | [AUDIT] Evidence preservation: 13 files safely copied to data\quarantine\INC-20261129142024-889522 (Original files untouched)
+2026-11-29 15:20:24.160 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.261 | INFO     | [AUDIT] Evidence preservation: 14 files safely copied to data\quarantine\INC-20261129142024-9415F4 (Original files untouched)
+2026-11-29 15:20:24.264 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.339 | INFO     | [AUDIT] Evidence preservation: 14 files safely copied to data\quarantine\INC-20261129142024-B84347 (Original files untouched)
+2026-11-29 15:20:24.340 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.435 | INFO     | [AUDIT] Evidence preservation: 15 files safely copied to data\quarantine\INC-20261129142024-2F88F2 (Original files untouched)
+2026-11-29 15:20:24.438 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.516 | INFO     | [AUDIT] Evidence preservation: 15 files safely copied to data\quarantine\INC-20261129142024-144CB1 (Original files untouched)
+2026-11-29 15:20:24.516 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.597 | INFO     | [AUDIT] Evidence preservation: 16 files safely copied to data\quarantine\INC-20261129142024-0F344F (Original files untouched)
+2026-11-29 15:20:24.604 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.673 | INFO     | [AUDIT] Evidence preservation: 16 files safely copied to data\quarantine\INC-20261129142024-24351A (Original files untouched)
+2026-11-29 15:20:24.675 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.781 | INFO     | [AUDIT] Evidence preservation: 17 files safely copied to data\quarantine\INC-20261129142024-BDB55B (Original files untouched)
+2026-11-29 15:20:24.785 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.878 | INFO     | [AUDIT] Evidence preservation: 17 files safely copied to data\quarantine\INC-20261129142024-E3D603 (Original files untouched)
+2026-11-29 15:20:24.882 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:24.985 | INFO     | [AUDIT] Evidence preservation: 18 files safely copied to data\quarantine\INC-20261129142024-192194 (Original files untouched)
+2026-11-29 15:20:24.985 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:25.067 | INFO     | [AUDIT] Evidence preservation: 18 files safely copied to data\quarantine\INC-20261129142025-8F16FD (Original files untouched)
+2026-11-29 15:20:25.068 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:25.175 | INFO     | [AUDIT] Evidence preservation: 19 files safely copied to data\quarantine\INC-20261129142025-7A9395 (Original files untouched)
+2026-11-29 15:20:25.176 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:25.298 | INFO     | [AUDIT] Evidence preservation: 19 files safely copied to data\quarantine\INC-20261129142025-B61698 (Original files untouched)
+2026-11-29 15:20:25.299 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:25.392 | INFO     | [AUDIT] Evidence preservation: 20 files safely copied to data\quarantine\INC-20261129142025-AE3471 (Original files untouched)
+2026-11-29 15:20:25.393 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).
+2026-11-29 15:20:25.486 | INFO     | [AUDIT] Evidence preservation: 20 files safely copied to data\quarantine\INC-20261129142025-55F976 (Original files untouched)
+2026-11-29 15:20:25.486 | INFO     | [AUDIT] [SIMULATION MODE] Suspect process PID=20316 (python.exe) identified. Process termination SIMULATED only (No actual process killed).

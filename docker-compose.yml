@@ -1,0 +1,16 @@
+services:
+  rdrs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rdrs_detector
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config.yaml:/app/config.yaml
+    environment:
+      - RDRS_ENV=server
+      - PYTHONUNBUFFERED=1
