@@ -366,7 +366,7 @@ def build_comprehensive_pdf():
 
     meta_data = [
         ["Author Name", "Daniel Okonokhua", "Intern / Student ID", "Inter3752"],
-        ["Project Version", "1.0.0 (Phases 1 - 10 Complete)", "Date", "November 29, 2026"],
+        ["Project Version", "1.0.0 (Phases 1 - 10 Complete)", "Date", "December 2, 2026"],
         ["Classification", "Defensive Security (Educational)", "Default Mode", "Simulation Mode: ENABLED"],
         ["GitHub Repository", "github.com/danokonokhua/Ransomware-Detection-Response-System", "Test Coverage", "29 Passed | 90% Coverage"],
     ]
